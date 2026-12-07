@@ -1,0 +1,7 @@
+MADHEL ANAC · consulta fallida. No se publicó una ficha parcial.
+Traceback (most recent call last):
+  File "/home/runner/work/gentedevuelo/gentedevuelo/scripts/sync_anac_madhel_official.py", line 155, in <module>
+    main()
+  File "/home/runner/work/gentedevuelo/gentedevuelo/scripts/sync_anac_madhel_official.py", line 141, in main
+    raise ValueError(f"MADHEL source incomplete. {len(results)} ok, {len(errors)} errors, {len(missing)} missing. Keeping last good snapshot.")
+ValueError: MADHEL source incomplete. 108 ok, 480 errors, 0 missing. Keeping last good snapshot.
