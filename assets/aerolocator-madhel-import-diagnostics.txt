@@ -4,4 +4,4 @@ Traceback (most recent call last):
     main()
   File "/home/runner/work/gentedevuelo/gentedevuelo/scripts/sync_anac_madhel_official.py", line 141, in main
     raise ValueError(f"MADHEL source incomplete. {len(results)} ok, {len(errors)} errors, {len(missing)} missing. Keeping last good snapshot.")
-ValueError: MADHEL source incomplete. 108 ok, 480 errors, 0 missing. Keeping last good snapshot.
+ValueError: MADHEL source incomplete. 91 ok, 496 errors, 1 missing. Keeping last good snapshot.
